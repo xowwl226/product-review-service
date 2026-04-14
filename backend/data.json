@@ -1,0 +1,249 @@
+[
+{
+  "model": "sessions.session",
+  "pk": "73absxinyi6bi3bv5rjy8ky1i4cdvhsp",
+  "fields": {
+    "session_data": ".eJxVjDsOAjEMBe-SGkWRY0deSnrOEDkbhyygRNpPhbg7rLQFtG9m3stE2dYat0XnOGVzNt6cfrck40PbDvJd2q3bsbd1npLdFXvQxV571uflcP8Oqiz1WyMKcQFgCClpckg8BJcFEJySV1DPyCqKQ_EQinrnHBELIvmQ0Lw_x1I23Q:1w627j:9nQ8Uga30IpSO1yLWeKQ7oPaJUf0Vg3BDAr37d8V89s",
+    "expire_date": "2026-04-10T08:00:55.348Z"
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$0dHxxWtLtTaHp5WWVjR0WX$KaY73pACH30A/qzLuYzkRqru/ErXZUnAZkqLx/C8cd8=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "test",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-24T06:09:14.183Z",
+    "created_at": "2026-03-24T06:09:14.470Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$uS78ogtaZ9Jq3SV59OER2s$DDWZ0We8jJfXX6DvtWVLuTm72kFGCPnuCeu/H9C5vE8=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-26T04:53:15.129Z",
+    "created_at": "2026-03-26T04:53:15.406Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$VPLIYCU7X98cb6GPa1V6xX$fW7dC3RQ3s4+ppAwXo5ocuWjsNZlqatGfCrJoeqUG5o=",
+    "last_login": "2026-03-27T08:00:55.335Z",
+    "is_superuser": true,
+    "username": "admin2",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-03-26T06:39:41.263Z",
+    "created_at": "2026-03-26T06:39:41.489Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "products.product",
+  "pk": 1,
+  "fields": {
+    "name": "크림",
+    "description": null,
+    "price": "10000.00",
+    "image": "",
+    "created_at": "2026-03-24T06:14:44.641Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 2,
+  "fields": {
+    "name": "테스트 제품",
+    "description": "설명입니다",
+    "price": "12000.00",
+    "image": "",
+    "created_at": "2026-03-24T08:36:23.169Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 3,
+  "fields": {
+    "name": "상품 1",
+    "description": "상품 설명 1",
+    "price": "10000.00",
+    "image": "",
+    "created_at": "2026-03-24T08:59:51.222Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 4,
+  "fields": {
+    "name": "상품 2",
+    "description": "상품 설명 2",
+    "price": "20000.00",
+    "image": "",
+    "created_at": "2026-03-24T09:00:22.951Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 5,
+  "fields": {
+    "name": "상품 3",
+    "description": "상품 설명 3",
+    "price": "30000.00",
+    "image": "",
+    "created_at": "2026-03-24T08:58:40.706Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 6,
+  "fields": {
+    "name": "상품 4",
+    "description": "상품 설명 4",
+    "price": "40000.00",
+    "image": "",
+    "created_at": "2026-03-24T08:58:50.033Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 7,
+  "fields": {
+    "name": "상품 5",
+    "description": "상품 설명 5",
+    "price": "50000.00",
+    "image": "",
+    "created_at": "2026-03-24T09:00:46.797Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 8,
+  "fields": {
+    "name": "상품 1",
+    "description": "상품 설명 1",
+    "price": "10000.00",
+    "image": "",
+    "created_at": "2026-03-26T00:31:23.883Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 9,
+  "fields": {
+    "name": "상품 2",
+    "description": "상품 설명 2",
+    "price": "20000.00",
+    "image": "",
+    "created_at": "2026-03-26T00:31:48.236Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 10,
+  "fields": {
+    "name": "테스트 상품",
+    "description": "리뷰 테스트용 상품",
+    "price": "10000.00",
+    "image": "",
+    "created_at": "2026-03-26T04:51:57.456Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 11,
+  "fields": {
+    "name": "테스트 상품",
+    "description": "리뷰 테스트용 상품",
+    "price": "10000.00",
+    "image": "",
+    "created_at": "2026-03-26T05:37:44.800Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 12,
+  "fields": {
+    "name": "고추장",
+    "description": "태양초고추장",
+    "price": "50000.00",
+    "image": "products/스크린샷_2026-03-27_154938.png",
+    "created_at": "2026-03-27T08:08:11.586Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 13,
+  "fields": {
+    "name": "오일",
+    "description": "오일",
+    "price": "25000.00",
+    "image": "products/스크린샷_2026-03-27_154905.png",
+    "created_at": "2026-03-27T08:10:47.165Z"
+  }
+},
+{
+  "model": "reviews.review",
+  "pk": 2,
+  "fields": {
+    "user": 1,
+    "product": 1,
+    "content": "이 제품은 정말 만족스럽습니다.",
+    "rating": 5,
+    "is_public": true,
+    "created_at": "2026-03-24T08:41:36.268Z",
+    "updated_at": "2026-03-24T08:41:36.268Z"
+  }
+},
+{
+  "model": "reviews.review",
+  "pk": 3,
+  "fields": {
+    "user": 2,
+    "product": 10,
+    "content": "테스트 리뷰입니다.",
+    "rating": 5,
+    "is_public": true,
+    "created_at": "2026-03-26T04:54:07.716Z",
+    "updated_at": "2026-03-26T04:54:07.716Z"
+  }
+},
+{
+  "model": "reviews.review",
+  "pk": 4,
+  "fields": {
+    "user": 2,
+    "product": 11,
+    "content": "테스트 리뷰입니다.",
+    "rating": 5,
+    "is_public": true,
+    "created_at": "2026-03-26T06:31:06.861Z",
+    "updated_at": "2026-03-26T06:31:06.861Z"
+  }
+}
+]
